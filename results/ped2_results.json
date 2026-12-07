@@ -1,0 +1,26 @@
+{
+  "clips": 12,
+  "frames": 2010,
+  "abnormal_frames": 1648,
+  "auc_regularity": 0.8242939709274257,
+  "eer_regularity": 0.24900599420694097,
+  "auc_raw_error": 0.6185817062704501,
+  "threshold": 0.0012955491023603825,
+  "regularity_cut": 0.5,
+  "app_rule": {
+    "caught_abnormal_frames": 0.6304611650485437,
+    "false_alarm_rate": 0.13535911602209943,
+    "alarm_precision": 0.9549632352941176,
+    "clips_caught": "12 of 12",
+    "events": 36,
+    "false_events": 3
+  },
+  "threshold_only": {
+    "caught_abnormal_frames": 0.9860436893203883,
+    "false_alarm_rate": 0.8453038674033149,
+    "alarm_precision": 0.8415328845157949,
+    "clips_caught": "12 of 12",
+    "events": 13,
+    "false_events": 0
+  }
+}
