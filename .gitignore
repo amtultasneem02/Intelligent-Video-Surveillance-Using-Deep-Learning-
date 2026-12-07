@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Datasets and big files (download them with scripts/download_ucsd.py)
+/data
+*.tar.gz
+*.part
+
+# Sample videos made from the dataset (research licence: don't publish them)
+testVideos/
+
+# Editor and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
