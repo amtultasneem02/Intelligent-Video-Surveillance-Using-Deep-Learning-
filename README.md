@@ -62,7 +62,7 @@ alarms and a busy one gives alarms only at its strangest moments. Details, and a
 
 ## Run the app (Windows)
 
-1. Install **Python 3.11** (python.org, tick "Add to PATH").
+1. Install **Python 3.10 to 3.14** (python.org, tick "Add to PATH").
 2. Double-click **`run.bat`**. The first time it creates a `.venv` and installs the requirements (a few
    minutes), then the app opens in the browser.
 3. Upload a CCTV video, or choose **Use a sample** (see below), and press **Analyse**.

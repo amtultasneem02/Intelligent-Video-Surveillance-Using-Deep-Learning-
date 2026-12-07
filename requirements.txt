@@ -1,4 +1,4 @@
-# Python 3.10 to 3.12 recommended (TensorFlow does not support every newest Python right away).
+# Python 3.10 to 3.14 (TensorFlow 2.22 supports all of them).
 tensorflow>=2.16,<3
 numpy>=1.26
 opencv-python>=4.8
